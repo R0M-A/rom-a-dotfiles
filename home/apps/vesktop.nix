@@ -311,11 +311,11 @@ in
           ImageZoom = {
             enabled = true;
             saveZoomValues = false;
-            invertScroll = false;
+            invertScroll = true;
             nearestNeighbour = true;
             square = true;
             zoom = 2;
-            size = 100;
+            size = 300;
             zoomSpeed = 0.5;
           };
 
