@@ -199,7 +199,7 @@
     (btop.override { rocmSupport = true; })
     tor-browser
     uefitool
-    rpi-imager
+#     rpi-imager
     (pkgs.callPackage ../../modules/kate-wakatime.nix { })
     heroic
     vscode-fhs

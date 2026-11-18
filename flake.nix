@@ -45,6 +45,7 @@
           ./modules/git.nix
           ./modules/tex.nix
           ./modules/jp.nix
+          ./modules/gparted.nix
           ./modules/wire-guard.nix
         ];
       };
@@ -55,6 +56,7 @@
           ./hosts/misao-13
           home
           ./modules/obs.nix
+          ./modules/gparted.nix
           ./modules/git.nix
         ];
       };
