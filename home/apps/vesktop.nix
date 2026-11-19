@@ -30,7 +30,7 @@ in
       splashTheming = true;
       splashPixelated = false;
       # splashColor = "#ffffff";
-      # splashBackground = "#000000";
+      splashBackground = "#000000";
 
       tray = true;
       minimizeToTray = true;
