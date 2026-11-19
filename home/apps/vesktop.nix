@@ -330,7 +330,7 @@ in
 
           JumpToTop.enabled = true;
 
-          #           KeepCurrentChannel.enabled = false;
+          KeepCurrentChannel.enabled = true;
 
           #           LoadingQuotes = {
           #             enabled = false;
