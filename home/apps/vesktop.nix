@@ -353,7 +353,7 @@ in
             enableDeleteOnClick = true;
             enableDoubleClickToEdit = true;
             enableDoubleClickToReply = true;
-            requireModifier = false;
+            requireModifier = true;
           };
 
           MessageLatency = {
