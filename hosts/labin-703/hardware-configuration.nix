@@ -16,17 +16,21 @@
   fileSystems."/" =
     { device = "/dev/disk/by-uuid/d61b27a9-73ac-49d4-b16c-257d77cfcc1e";
       fsType = "ext4";
+      neededForBoot = true;
     };
 
   fileSystems."/boot" =
     { device = "/dev/disk/by-uuid/20B1-B166";
       fsType = "vfat";
+      neededForBoot = true;
       options = [ "fmask=0077" "dmask=0077" ];
     };
 
   fileSystems."/mnt/Magare" =
     { device = "/dev/disk/by-uuid/efe408e7-fa1c-4cbb-ae0f-8b25efb970ff";
       fsType = "f2fs";
+      neededForBoot = false;
+      options = [ "nofail" ];
     };
 
   swapDevices = [ ];
