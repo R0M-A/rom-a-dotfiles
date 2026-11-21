@@ -16,7 +16,7 @@
   #Hardware specific packages
   #   programs.coolercontrol.enable = true;
   environment.systemPackages = with pkgs; [
-    rocmPackages.rocm-smi
+#     rocmPackages.rocm-smi
     lm_sensors
     #     liquidctl
     pciutils
@@ -26,20 +26,6 @@
   #Hardware specific services
   #services.cpupower-gui.enable = true;
   #services.hardware.openrgb.enable = true;
-
-  #GPU drivers (6500 xt)
-  #   services.xserver.videoDrivers = [ "amdgpu" ];
-  hardware = {
-    amdgpu = {
-      initrd.enable = true;
-      opencl.enable = true;
-#       zluda.enable = true; nixos rebuild blocker
-    };
-    graphics = {
-      enable = true;
-      enable32Bit = true;
-    };
-  };
 
   hardware.enableRedistributableFirmware = true;
 }

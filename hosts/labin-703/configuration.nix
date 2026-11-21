@@ -196,7 +196,7 @@
     remmina
     #     electrum
     scrcpy
-    (btop.override { rocmSupport = true; })
+    (btop.override { cudaSupport = true; rocmSupport = true; })
     tor-browser
     uefitool
 #     rpi-imager
