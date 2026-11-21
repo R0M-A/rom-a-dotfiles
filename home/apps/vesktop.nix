@@ -377,7 +377,7 @@ in
 
           MoreQuickReactions = {
             enabled = true;
-            reactionCount = 13;
+            reactionCount = 8;
           };
 
           #           MusicRichPresence = {
@@ -407,10 +407,10 @@ in
           #           NoMaskedUrlPaste.enabled = false;
           #           NoMiddleClickPaste.enabled = false;
 
-          NoMosaic = {
-            enabled = true;
-            inlineVideo = true;
-          };
+#           NoMosaic = {
+#             enabled = false;
+#             inlineVideo = true;
+#           };
 
           NoOnboardingDelay.enabled = true;
 
@@ -709,7 +709,7 @@ in
 
           WebScreenShareFixes = {
             enabled = true;
-            experimentalAV1Support = true;
+            experimentalAV1Support = false;
             betterCodecs = true;
           };
 
