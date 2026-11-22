@@ -26,6 +26,8 @@
     blacklistedKernelModules = [ "nouveau" ];
   };
   services.xserver.videoDrivers = [ "nvidia" ];
+
+  # https://wiki.nixos.org/wiki/CUDA#Enabling_CUDA_In_Packages
   nixpkgs.config.cudaSupport = true;
   nix.settings = {
     substituters = [ "https://cache.nixos-cuda.org" ];
