@@ -21,14 +21,19 @@
     };
   };
 
-  # Nvidia (1070ti)
   boot = {
     kernelParams = [ "NVreg_UsePageAttributeTable=1" ];
     blacklistedKernelModules = [ "nouveau" ];
   };
   services.xserver.videoDrivers = [ "nvidia" ];
+  nixpkgs.config.cudaSupport = true;
+  nix.settings = {
+    substituters = [ "https://cache.nixos-cuda.org" ];
+    trusted-public-keys = [ "cache.nixos-cuda.org:74DUi4Ye579gUqzH4ziL9IyiJBlDpMRn9MBN8oNan9M=" ];
+  };
 
   # AMD (6500 xt)
   # services.xserver.videoDrivers = [ "amdgpu" ];
+  # nixpkgs.config.rocmSupport = true;
 
 }
