@@ -19,7 +19,6 @@
       branch = "legacy_580"; # 20 series and beyond
       nvidiaSettings = true;
     };
-
   };
 
   # Nvidia (1070ti)
