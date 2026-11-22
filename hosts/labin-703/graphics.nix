@@ -28,6 +28,7 @@
   services.xserver.videoDrivers = [ "nvidia" ];
 
   # https://wiki.nixos.org/wiki/CUDA#Enabling_CUDA_In_Packages
+  # https://ryantm.github.io/nixpkgs/languages-frameworks/cuda/
   nixpkgs.config.cudaSupport = true;
   nix.settings = {
     substituters = [ "https://cache.nixos-cuda.org" ];
