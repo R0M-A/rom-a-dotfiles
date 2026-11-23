@@ -10,8 +10,8 @@
       "nix-command"
       "flakes"
     ];
-    #     cores = 15;
-    max-jobs = 30;
+    cores = 6;
+    max-jobs = 4; # Useful to set 1 when compiling CUDA stuff, it loves to eat all the RAM
   };
 
   zramSwap = {
@@ -149,7 +149,10 @@
   };
 
   # Install thunderbird
-  programs.thunderbird.enable = true;
+  programs.thunderbird = {
+    enable = true;
+    package = pkgs.thunderbird-bin;
+  };
 
   # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
@@ -172,7 +175,7 @@
     mpv
     #     vlc
     libreoffice-qt
-    librewolf
+    librewolf-bin
     nicotine-plus
     rnote
     ani-cli
@@ -183,7 +186,7 @@
     #     handbrake
     inkscape-with-extensions
     #     jpegoptim
-    firefox
+    firefox-bin
     #     calibre
     #     protonup-qt
     simple-scan
