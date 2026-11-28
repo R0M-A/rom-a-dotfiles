@@ -10,8 +10,8 @@
       "nix-command"
       "flakes"
     ];
-    cores = 6;
-    max-jobs = 4; # Useful to set 1 when compiling CUDA stuff, it loves to eat all the RAM
+    cores = 14;
+    max-jobs = 2; # Useful to set 1 when compiling CUDA stuff, it loves to eat all the RAM
   };
 
   zramSwap = {
@@ -24,7 +24,6 @@
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
   boot.binfmt.emulatedSystems = [ "aarch64-linux" ]; # cross-comile
-  #   boot.kernelParams = [ "video=HDMI-A-1:1920x1080@75" "video=DP-1:1920x1080@60" ]; # remove 2-3s of black screen
 
   networking = {
     networkmanager.enable = true;
