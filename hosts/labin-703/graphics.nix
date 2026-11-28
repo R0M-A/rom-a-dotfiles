@@ -22,7 +22,16 @@
   };
 
   boot = {
-    kernelParams = [ "NVreg_UsePageAttributeTable=1" ];
+    kernelParams = [
+      "NVreg_UsePageAttributeTable=1" # better memory management method (Page Attribute Table)
+      "NVreg_InitializeSystemMemoryAllocations=0" # https://gist.github.com/denji/52b9b0980ef3dadde0ff3d3ccf74a2a6#file-01-nvidia-conf-L58
+
+      "NVreg_EnableStreamMemOPs=1" # Enables CUDA Stream Memory Operations in user-mode applications
+      ''NVreg_RegistryDwords="PeerMappingOverride=1;"''
+
+      "video=HDMI-A-1:1920x1080@75"
+      "video=DVI-D-1:1920x1080@60"
+    ];
     blacklistedKernelModules = [ "nouveau" ];
   };
   services.xserver.videoDrivers = [ "nvidia" ];
