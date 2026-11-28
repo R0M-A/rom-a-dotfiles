@@ -218,7 +218,7 @@ in
 
           CustomIdle = {
             enabled = true;
-            idleTimeout = 60;
+            idleTimeout = 0;
             remainInIdle = true;
           };
 
