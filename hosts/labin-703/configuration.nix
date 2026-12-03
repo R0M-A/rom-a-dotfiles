@@ -111,21 +111,6 @@
     };
   };
 
-  # Define a user account. Home manager its environment.
-  users.users.romana = {
-    isNormalUser = true;
-    description = "Romana";
-    extraGroups = [
-      "networkmanager"
-      "wheel"
-      "scanner"
-      "lp"
-      "libvirtd"
-      "kvm"
-      "cdrom"
-    ];
-  };
-
   # Install steam
 
   programs.steam = {

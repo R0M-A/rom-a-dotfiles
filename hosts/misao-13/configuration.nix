@@ -62,10 +62,6 @@
     LC_TIME = "hr_HR.UTF-8";
   };
 
-  # Enable the X11 windowing system.
-  # You can disable this if you're only using the Wayland session.
-  services.xserver.enable = false;
-
   # Configure console keymap
   console.keyMap = "croat";
 
@@ -84,6 +80,8 @@
   services.printing.enable = true;
 
   services.hardware.bolt.enable = true;
+
+#   services.qbittorrent.enable = true;
 
   # Enable sound with pipewire.
   services.pulseaudio.enable = false;
@@ -134,23 +132,13 @@
     hyfetch
     fastfetch
     flashprog
-    osu-lazer-bin
     btop
-    vesktop
+    ccid
+    mpv
+    drawy
     keepassxc
-    (android-studio-full.withSdk
-      (androidenv.composeAndroidPackages {
-        platformVersions = [
-          "36"
-          "36.1"
-        ];
-        includeNDK = true;
-      }).androidsdk
-    )
+    qbittorrent
     android-tools
-    (prismlauncher.override {
-      jdks = [ jdk25 ];
-    })
   ];
 
   programs.steam = {

@@ -23,13 +23,12 @@
     let
       specialArgs = { inherit inputs; };
       system = "x86_64-linux";
-      home = {
+      homeSetup = {
         imports = [ inputs.home-manager.nixosModules.default ];
         home-manager = {
           useGlobalPkgs = true;
           useUserPackages = true;
           extraSpecialArgs = specialArgs;
-          users.romana = ./home/romana.nix;
         };
       };
     in
@@ -38,7 +37,9 @@
         inherit specialArgs system;
         modules = [
           ./hosts/labin-703
-          home
+          homeSetup
+          ./users/romana
+
 #           ./modules/LLM/llama-cpp.nix
           ./modules/razer-mouse.nix
           ./modules/obs.nix
@@ -54,7 +55,8 @@
         inherit specialArgs system;
         modules = [
           ./hosts/misao-13
-          home
+          homeSetup
+          ./users/romana
           ./modules/obs.nix
           ./modules/gparted.nix
           ./modules/git.nix

@@ -91,8 +91,7 @@ in
         winCtrlQ = false;
         macosVibrancyStyle = "";
         windowsMaterial = transparencyOption;
-        inherit disableMinSize;
-        inherit nativeTitleBar;
+        inherit disableMinSize nativeTitleBar;
 
         # uiElements
         # notifications
