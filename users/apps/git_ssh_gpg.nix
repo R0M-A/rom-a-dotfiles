@@ -24,11 +24,18 @@
     settings = {
       "github.com" = {
         User = "git";
-        IdentitiesOnly = "yes";
         IdentityFile = inputs.secrets.ssh.github;
       };
+
+      "homelab.llamato.dev" = {
+        User = "romana";
+        IdentityFile = inputs.secrets.ssh.tina;
+      };
+
       "*" = {
         addKeysToAgent = "confirm 1h";
+        IdentitiesOnly = "yes";
+        addKeysToAgent = "yes";
       };
     };
   };

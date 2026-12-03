@@ -43,7 +43,6 @@
 #           ./modules/LLM/llama-cpp.nix
           ./modules/razer-mouse.nix
           ./modules/obs.nix
-          ./modules/git.nix
           ./modules/tex.nix
           ./modules/jp.nix
           ./modules/gparted.nix
@@ -59,7 +58,6 @@
           ./users/romana
           ./modules/obs.nix
           ./modules/gparted.nix
-          ./modules/git.nix
         ];
       };
     };

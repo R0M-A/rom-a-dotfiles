@@ -2,7 +2,7 @@
 # your system. Help is available in the configuration.nix(5) man page, on
 # https://search.nixos.org/options and in the NixOS manual (`nixos-help`).
 
-{ pkgs, inputs, ... }:
+{ pkgs, ... }:
 {
   nix.settings = {
     auto-optimise-store = true;
@@ -204,14 +204,6 @@
     )
   ];
 
-  # Set up PGP
-  programs.gnupg.agent = {
-    enable = true;
-    enableSSHSupport = true;
-    pinentryPackage = pkgs.pinentry-qt;
-  };
-  programs.seahorse.enable = true; # pgp gui
-
   # Virt-manager
   programs.virt-manager.enable = true;
   virtualisation = {
@@ -236,25 +228,6 @@
   services.zerotierone = {
     enable = true;
     joinNetworks = [ "743993800f415883" ];
-  };
-
-  programs.ssh = {
-    extraConfig = ''
-      Host tina-server
-        User romana
-        HostName homelab.llamato.dev
-        IdentitiesOnly yes
-        IdentityFile ${inputs.secrets.ssh.tina}
-      Host openwrt
-        User root
-        HostName 192.168.1.1
-        IdentitiesOnly yes
-        IdentityFile ${inputs.secrets.ssh.openwrt}
-      Host github.com
-        User git
-        IdentitiesOnly yes
-        IdentityFile ${inputs.secrets.ssh.github}
-    '';
   };
 
   # This value determines the NixOS release from which the default
