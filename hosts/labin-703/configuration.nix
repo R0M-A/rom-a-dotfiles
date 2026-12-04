@@ -67,6 +67,13 @@
   # Firmware updater
   services.fwupd.enable = true;
 
+  #uni
+  services.mysql = {
+    enable = true;
+    package = pkgs.mariadb_118;
+  };
+
+
 #   services.ipp-usb.enable = true;
 
   services.printing = {
@@ -192,6 +199,8 @@
     #     anime4k
     eclipses.eclipse-java
     nixd
+#     mycli
+    dbeaver-bin
 
     android-tools
     (android-studio.withSdk
