@@ -24,15 +24,6 @@
   boot.kernelModules = [ "video=eDP-1:1920x1080@60" ]; # "thinkpad_acpi.force_load=1"
 
   networking.hostName = "misao-13"; # Define your hostname.
-  # networking.wireless.enable = true;  # Enables wireless support via wpa_supplicant.
-
-  # Configure network proxy if necessary
-  # networking.proxy.default = "http://user:password@proxy:port/";
-  # networking.proxy.noProxy = "127.0.0.1,localhost,internal.domain";
-
-  # Enable networking
-  networking.networkmanager.enable = true;
-  networking.modemmanager.enable = true;
 
   services.zerotierone = {
     enable = true;
@@ -48,9 +39,6 @@
 #       driver = Synaptics 06cb:009a # figure it out one day
 #     };
   };
-
-  #   networking.firewall.allowedTCPPorts = [ 25565 ];
-  #   networking.firewall.allowedUDPPorts = [ 25565 ];
 
   # Set your time zone.
   time.timeZone = "Europe/Zagreb";
@@ -164,19 +152,6 @@
     builtins.elem (lib.getName pkg) [
       "osu-lazer-bin"
     ];
-
-  # Some programs need SUID wrappers, can be configured further or are
-  # started in user sessions.
-  # programs.mtr.enable = true;
-  # programs.gnupg.agent = {
-  #   enable = true;
-  #   enableSSHSupport = true;
-  # };
-
-  # List services that you want to enable:
-
-  # Enable the OpenSSH daemon.
-  # services.openssh.enable = true;
 
   # Open ports in the firewall.
   # networking.firewall.allowedTCPPorts = [ ... ];
