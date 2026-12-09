@@ -25,6 +25,10 @@
 
   networking.hostName = "misao-13"; # Define your hostname.
 
+  # Enable networking
+  networking.networkmanager.enable = true;
+  networking.modemmanager.enable = true;
+
   services.zerotierone = {
     enable = true;
     joinNetworks = [
