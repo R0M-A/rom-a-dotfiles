@@ -41,6 +41,14 @@
     ];
   };
 
+  services.fprintd = {
+    enable = true;
+#     tod = {
+#       enable = true;
+#       driver = Synaptics 06cb:009a # figure it out one day
+#     };
+  };
+
   #   networking.firewall.allowedTCPPorts = [ 25565 ];
   #   networking.firewall.allowedUDPPorts = [ 25565 ];
 
