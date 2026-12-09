@@ -20,6 +20,7 @@
 
   programs.ssh = {
     enable = true;
+    enableDefaultConfig = false;
     settings = {
       "github.com" = {
         User = "git";
@@ -27,7 +28,7 @@
         IdentityFile = inputs.secrets.ssh.github;
       };
       "*" = {
-        addKeysToAgent = "yes";
+        addKeysToAgent = "confirm 1h";
       };
     };
   };

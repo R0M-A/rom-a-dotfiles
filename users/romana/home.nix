@@ -4,15 +4,15 @@
 {
   imports = [
     ../apps/vesktop.nix
-    ../apps/git_ssh.nix
+    ../apps/git_ssh_gpg.nix
   ];
 
   home.packages = with pkgs; [
     kdePackages.kate
     kdePackages.filelight
     kdePackages.skanlite
-    #     kdePackages.isoimagewriter
-    #     kdePackages.kdenlive
+    kdePackages.isoimagewriter
+    kdePackages.kdenlive
     kdePackages.kgpg
     kdePackages.plasma-login-manager
     kdePackages.audiocd-kio
