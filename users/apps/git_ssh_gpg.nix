@@ -35,7 +35,6 @@
       "*" = {
         addKeysToAgent = "confirm 1h";
         IdentitiesOnly = "yes";
-        addKeysToAgent = "yes";
       };
     };
   };
