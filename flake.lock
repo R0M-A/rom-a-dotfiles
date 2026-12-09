@@ -102,8 +102,8 @@
     },
     "secrets": {
       "locked": {
-        "lastModified": 1796265714,
-        "narHash": "sha256-Art4Ayb6CS/X7Cfyu0uFnEBZi2bUbXj4LCepNmNEAlA=",
+        "lastModified": 1794166974,
+        "narHash": "sha256-mQGl2B1sfWr7HAXH4qzpndpKHANCTjKwhtaKujMgG7o=",
         "path": "/etc/nixos/.secrets",
         "type": "path"
       },
